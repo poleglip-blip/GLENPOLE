@@ -178,10 +178,18 @@
 
         // --- CACHE / STORAGE LOGIC ---
         const defaultQuestions = [
-            { q: "What is 10 + 10?", a: "20", o: ["20", "15", "25", "30"] },
-            { q: "Mario's hat color?", a: "Red", o: ["Red", "Green", "Blue", "Yellow"] },
-            { q: "Who is Mario's brother?", a: "Luigi", o: ["Luigi", "Wario", "Peach", "Bowser"] },
-            { q: "Collect what for points?", a: "Coins", o: ["Coins", "Goombas", "Bushes", "Pipes"] }
+            { q: "What is the best way to keep your tummy healthy? (保持腸胃健康最好
+的方法是什麼？)
+", a: "Drink 8-10 glasses of water (每天喝 8-10 杯水) 
+", o: ["Drink 8-10 glasses of water (每天喝 8-10 杯水) 
+", "Eat expired food (吃過期的食物) ", "Never exercise (從不運動) ", "Eating too many fruits (吃太多水果)"] },
+            { q: "Who is the person that helps you with your medicine? (誰會幫助你使用
+藥物？)
+", a: "A Pharmacist (藥師)", o: ["A Pharmacist (藥師)", "A Chef (廚師)", " Teacher (老師)", "An Engineer一名工程師"] },
+            { q: "If you feel a bad reaction after taking medicine, you should: (如果吃藥
+後感覺不舒服（異常反應），你應該：)", a: "Consult a doctor (諮詢醫生)", o: ["Consult a doctor (諮詢醫生)", "Take more medicine (吃更多的藥)", "Go to sleep (去睡覺)", "Play玩"] },
+            { q: " To have a "Happy Tummy," you should eat: (為了擁有「開心的肚子」，
+你應該吃：)", a: "A balanced diet with vegetables (均衡的飲食與蔬菜)", o: ["A balanced diet with vegetables (均衡的飲食與蔬菜)", "Expired food (過期的食物) ", "Only candy (只吃糖果)", "Chocolate朱古力"] }
         ];
 
         // Load from storage or use defaults
